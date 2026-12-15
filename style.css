@@ -283,10 +283,8 @@
         html {
           scroll-behavior: auto;
         }
-      }
-      /* darken card photos so white text stays readable */
+      } 
       .card[style] { background-color: #595959; background-blend-mode: multiply; }
-      /* heritage photos fade into the page on the text side (desktop) */
       @media (min-width: 701px) {
         .heritage { position: relative; }
         .heritage::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; }
@@ -294,7 +292,6 @@
         .heritage.right::before { background: linear-gradient(to right, rgba(255,251,245,0) 5%, rgba(255,251,245,.55) 20%, rgba(255,251,245,.78) 30%, rgba(255,251,245,.88) 40%); }
         .heritage.left::before { background: linear-gradient(to right, rgba(255,251,245,.88) 38%, rgba(255,251,245,.62) 52%, rgba(255,251,245,.3) 66%, rgba(255,251,245,.08) 80%, rgba(255,251,245,0) 90%); }
       }
-      /* polish */
       h1, h2, h3, h4 { text-wrap: balance; }
       p { text-wrap: pretty; line-height: 1.7; }
       h3 { font-size: 26px; }
@@ -310,7 +307,6 @@
       .box { box-shadow: 0 8px 16px -8px rgba(22,31,74,.55); }
       .photos img { border-radius: 10px; box-shadow: 0 4px 10px #0005; }
       :focus-visible { outline: 3px solid #9eaae6; outline-offset: 3px; }
-      /* Ananda has no real digits, so number badges use a serif with lining figures */
       .box b { font-family: "Times New Roman", Times, serif; font-weight: 700; font-size: 18px; line-height: 1; text-shadow: none; font-variant-numeric: lining-nums; }
     
       @media (prefers-reduced-motion: no-preference) {
@@ -555,7 +551,6 @@
         }
     
 
-/* page progress bar (inside the sticky menu) */
 .progress { position: absolute; left: 0; right: 0; bottom: 0; display: block; height: 4px; background: rgba(158, 170, 230, 0.3); }
 .progress::before { content: ""; display: block; height: 100%; width: var(--to); background: linear-gradient(90deg, #9eaae6, #161f4a); border-radius: 0 4px 4px 0; }
 @media (prefers-reduced-motion: no-preference) {
@@ -564,7 +559,6 @@
 }
 nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: #9eaae6; }
 
-/* previous / next bar */
 .pager { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 36px max(20px, calc(50% - 560px)); }
 .pager > span { grid-column: 2; font-size: 16px; color: #17365d; }
 .pager a { background: #161f4a; color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 30px; box-shadow: 0 4px 4px #0004; transition: background-color 0.2s, color 0.2s; }
