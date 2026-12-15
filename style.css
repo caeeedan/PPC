@@ -1,0 +1,579 @@
+      @font-face {
+        font-family: Chant;
+        src:
+          url("assets/Chanticleerroman-4ZnI.ttf"), url("assets/Chanticleerroman-4Znl.ttf"),
+          local("ChanticleerRoman");
+      }
+      @font-face {
+        font-family: Ananda;
+        src:
+          url("assets/AnandaBlackPersonalUseRegular-rg9Rx.ttf"),
+          local("Ananda Black Personal Use");
+      }
+      @font-face {
+        font-family: Valentine;
+        src:
+          url("assets/MyValentinePersonalUse-1GY9v.ttf");
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 70px;
+      }
+      body {
+        font:
+          18px/1.6 Chant,
+          Georgia,
+          serif;
+        background: #fffbf5;
+        color: #17365d;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      nav strong {
+        font-family: Ananda, Valentine, cursive;
+        font-weight: 400;
+        line-height: 1.4;p {
+        text-shadow: 0 0 0.2px rgba(0, 0, 0, 0.5), 0 0 0.2px rgba(0, 0, 0, 0.5);
+        }
+        
+        
+      }
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: #fff;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 30px;
+        justify-content: space-between;
+        padding: 18px 6vw;
+        font-size: 22px;
+      }
+      nav strong {
+        font-weight: 400;
+      }
+      nav a {
+        color: inherit;
+        text-decoration: none;
+        margin-right: 24px;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      .hero {
+        min-height: 650px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        text-align: center;
+        color: #fff;
+        background: center/cover;
+        padding: 40px 20px;
+        text-shadow: 0 2px 6px #000a;
+      }
+      h1 {
+        font-size: clamp(36px, 5vw, 68px);
+        text-shadow:
+            -1px -1px 0 black,
+            1px -1px 0 black,
+            -1px  1px 0 black,
+            1px  1px 0 black;
+      }
+      .hero p {
+        max-width: 700px;
+        font-size: 22px;
+        text-shadow: 2px 2px 5px black;
+
+      }
+      .btn {
+        background: #ffffff;
+        color: #111;
+        text-shadow: none;
+        text-decoration: none;
+        padding: 12px 26px;
+        border-radius: 30px;
+        box-shadow: 0 4px 4px #0004;
+      }
+      section {
+        padding: 50px max(20px, calc(50% - 560px));
+        text-align: center;
+      }
+      h2 {
+        font-size: 36px;
+        margin: 20px 0 8px;
+      }
+      .lead {
+        max-width: 820px;
+        margin: 0 auto 30px;
+        
+      }
+      .three {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+        text-align: left;
+      }
+      .box {
+        background: #161f4a;
+        color: #fff;
+        border-radius: 10px;
+        padding: 24px;
+        box-shadow: 0 4px 8px #0004;
+      }
+      .box h3 {
+        margin-bottom: 10px;
+      }
+      .box b {
+        display: inline-grid;
+        place-items: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: #9eaae6;
+        color: #111;
+        margin-right: 10px;
+      }
+      .heritage {
+        display: flex;
+        min-height: 320px;
+        background: center/cover;
+        border-radius: 13px;
+        box-shadow: 0 4px 10px #0004;
+        margin-bottom: 24px;
+        padding: 24px;
+      }
+      .heritage div {
+        max-width: 640px;
+      }
+      .right {
+        justify-content: flex-end;
+        text-align: right;
+      }
+      .left {
+        text-align: left;
+      }
+      .media {
+        background: linear-gradient(#161f4a, #000);
+        color: #fff;
+      }
+      .media h2 {
+        color: #add8e6;
+      }
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 20px;
+      }
+      .tabs button {
+        font: inherit;
+        cursor: pointer;
+        background: #fff;
+        color: #000;
+        border: 1px solid #000;
+        border-radius: 30px;
+        padding: 4px 24px;
+        box-shadow: 0 4px 4px #0006;
+      }
+      .tabs [aria-selected="true"] {
+        background: #444;
+        color: #fff;
+        border-color: #fff;
+      }
+      .panel {
+        background: #000;
+        border-radius: 13px;
+        overflow: hidden;
+        text-align: left;
+      }
+      .panel[hidden] {
+        display: none;
+      }
+      .panel h3 {
+        text-align: center;
+        font-size: 42px;
+        color: #ddd;
+        padding: 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .card {
+        background: #111 center/cover;
+        padding: 22px;
+        min-height: 190px;
+      }
+      .card p {
+        font-size: 16px;
+        text-shadow: 2px 2px 5px black;
+      }
+      .intro {
+        display: flex;
+        align-items: center;
+      }
+      .card header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        border-bottom: 1px solid #fff;
+        margin-bottom: 10px;
+        padding-bottom: 6px;
+      }
+      .card h4,
+      .dish h4 {
+        font-size: 22px;
+        font-weight: 400;
+      }
+      .date {
+        background: #9eaae6;
+        color: #000;
+        border-radius: 30px;
+        padding: 0 16px;
+        font-size: 15px;
+      }
+      .wide p + p {
+        margin-top: 16px;
+      }
+      .dish {
+        padding: 20px;
+      }
+      .photos {
+        display: flex;
+        gap: 12px;
+        margin-top: 14px;
+      }
+      .photos img {
+        flex: 1;
+        min-width: 0;
+        height: 140px;
+        object-fit: cover;
+      }
+      footer {
+        background: #000;
+        color: #fff;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 30px;
+        padding: 40px 20px;
+        text-align: center;
+      }
+      @media (max-width: 700px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .photos img {
+          height: 90px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      /* darken card photos so white text stays readable */
+      .card[style] { background-color: #595959; background-blend-mode: multiply; }
+      /* heritage photos fade into the page on the text side (desktop) */
+      @media (min-width: 701px) {
+        .heritage { position: relative; }
+        .heritage::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; }
+        .heritage > div { position: relative; }
+        .heritage.right::before { background: linear-gradient(to right, rgba(255,251,245,0) 5%, rgba(255,251,245,.55) 20%, rgba(255,251,245,.78) 30%, rgba(255,251,245,.88) 40%); }
+        .heritage.left::before { background: linear-gradient(to right, rgba(255,251,245,.88) 38%, rgba(255,251,245,.62) 52%, rgba(255,251,245,.3) 66%, rgba(255,251,245,.08) 80%, rgba(255,251,245,0) 90%); }
+      }
+      /* polish */
+      h1, h2, h3, h4 { text-wrap: balance; }
+      p { text-wrap: pretty; line-height: 1.7; }
+      h3 { font-size: 26px; }
+      .heritage h3 { font-size: 30px; margin-bottom: 6px; }
+      nav { box-shadow: 0 1px 0 rgba(23,54,93,.12), 0 8px 18px -12px rgba(23,54,93,.4); }
+      nav strong { font-size: 26px; }
+      nav a:hover { text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: #9eaae6; }
+      section { padding-top: 64px; padding-bottom: 64px; }
+      .btn { transition: background-color .2s, box-shadow .2s; }
+      .btn:hover { background: #9eaae6; box-shadow: 0 6px 10px #0005; }
+      .tabs button:not([aria-selected="true"]):hover { background: #9eaae6; }
+      .heritage { box-shadow: 0 8px 20px -8px rgba(22,31,74,.5); }
+      .box { box-shadow: 0 8px 16px -8px rgba(22,31,74,.55); }
+      .photos img { border-radius: 10px; box-shadow: 0 4px 10px #0005; }
+      :focus-visible { outline: 3px solid #9eaae6; outline-offset: 3px; }
+      /* Ananda has no real digits, so number badges use a serif with lining figures */
+      .box b { font-family: "Times New Roman", Times, serif; font-weight: 700; font-size: 18px; line-height: 1; text-shadow: none; font-variant-numeric: lining-nums; }
+    
+      @media (prefers-reduced-motion: no-preference) {
+        @keyframes pop {
+          from {
+            opacity: 0;
+            translate: 0 24px;
+            scale: 0.92;
+          }
+        }
+        @keyframes bob {
+          50% {
+            translate: 0 -6px;
+          }
+        }
+        @keyframes wiggle {
+          25% {
+            rotate: -8deg;
+          }
+          75% {
+            rotate: 8deg;
+          }
+        }
+        @keyframes boing {
+          40% {
+            scale: 1.15;
+          }
+          70% {
+            scale: 0.95;
+          }
+        }
+        .hero h1,
+        .hero p {
+          animation: pop 0.7s cubic-bezier(0.3, 1.6, 0.5, 1) backwards;
+        }
+        .hero p {
+          animation-delay: 0.2s;
+        }
+        .btn {
+          animation:
+            pop 0.6s 0.4s backwards,
+            bob 2.4s 1.2s ease-in-out infinite;
+          transition: scale 0.2s;
+        }
+        .btn:hover {
+          scale: 1.08;
+        }
+        nav a {
+          display: inline-block;
+          transition: translate 0.2s;
+        }
+        nav a:hover {
+          translate: 0 -4px;
+        }
+        .box,
+        .heritage,
+        .card,
+        .photos img,
+        .tabs button {
+          transition:
+            translate 0.25s,
+            rotate 0.25s,
+            scale 0.25s;
+        }
+        .box:hover {
+          translate: 0 -8px;
+          rotate: -1deg;
+        }
+        .box:nth-child(even):hover {
+          rotate: 1deg;
+        }
+        .box:hover b,
+        .card:hover .date {
+          animation: wiggle 0.5s;
+        }
+        .heritage:hover {
+          translate: 0 -5px;
+        }
+        .card:hover {
+          position: relative;
+          z-index: 1;
+          scale: 1.025;
+        }
+        .photos img:hover {
+          scale: 1.1;
+          rotate: 3deg;
+        }
+        .tabs button:hover {
+          translate: 0 -3px;
+        }
+        .tabs [aria-selected="true"] {
+          animation: boing 0.4s;
+        }
+        .panel .card,
+        .dish {
+          animation: pop 0.5s backwards;
+        }
+        .grid > :nth-child(2) {
+          animation-delay: 0.08s;
+        }
+        .grid > :nth-child(3) {
+          animation-delay: 0.16s;
+        }
+        .grid > :nth-child(4) {
+          animation-delay: 0.24s;
+        }
+        .grid > :nth-child(5) {
+          animation-delay: 0.32s;
+        }
+        .grid > :nth-child(6) {
+          animation-delay: 0.4s;
+        }
+      }
+    
+      html {
+        scroll-padding-top: var(--nav, 70px);
+      }
+      img {
+        max-width: 100%;
+      }
+      .three {
+        grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      }
+      @media (max-width: 700px) {
+        nav {
+          padding: 8px 12px;
+          gap: 0;
+          justify-content: center;
+          font-size: 18px;
+          z-index: 3;
+          box-shadow: 0 2px 6px #0002;
+        }
+        nav strong {
+          width: 100%;
+          text-align: center;
+          font-size: 22px;
+        }
+        nav div {
+          display: flex;
+          width: 100%;
+          justify-content: space-around;
+        }
+        nav a {
+          margin: 0;
+          padding: 8px;
+        }
+        .hero {
+          min-height: min(600px, 75svh);
+          padding: 32px 18px;
+        }
+        .hero p {
+          font-size: 18px;
+        }
+        .btn {
+          padding: 14px 28px;
+        }
+        section {
+          padding: 34px 16px;
+        }
+        h2 {
+          font-size: 28px;
+        }
+        .box {
+          padding: 20px;
+        }
+        .heritage {
+          padding: 196px 18px 18px;
+          background-color: #fff;
+          background-repeat: no-repeat;
+          background-size: auto 180px;
+          justify-content: flex-start;
+          text-align: left;
+        }
+        .heritage.right {
+          background-position: left top;
+        }
+        .heritage.left {
+          background-position: right top;
+        }
+        .tabs {
+          position: sticky;
+          top: var(--nav, 88px);
+          z-index: 2;
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 8px;
+          margin: 0 -16px 8px;
+          padding: 10px 12px;
+          background: #161f4a;
+        }
+        .tabs button {
+          min-height: 44px;
+          padding: 4px 0;
+          font-size: 16px;
+        }
+        .panel h3 {
+          font-size: 32px;
+          padding: 12px;
+        }
+        .card {
+          padding: 18px;
+          min-height: 0;
+        }
+        .card h4,
+        .dish h4 {
+          font-size: 20px;
+        }
+        .dish {
+          padding: 18px;
+        }
+        .photos {
+          gap: 8px;
+        }
+        .photos img {
+          height: 100px;
+        }
+      }
+      @media (hover: none) {
+        .box:hover,
+        .box:nth-child(even):hover,
+        .heritage:hover,
+        .card:hover,
+        .photos img:hover,
+        .tabs button:hover,
+        nav a:hover,
+        .btn:hover {
+          translate: none;
+          rotate: none;
+          scale: none;
+        }
+        .tabs button:active,
+        .btn:active,
+        nav a:active {
+          scale: 0.94;
+        }
+      }
+      
+
+    p, h2, h3, h4 {
+        
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.22);
+        }
+    
+
+/* page progress bar (inside the sticky menu) */
+.progress { position: absolute; left: 0; right: 0; bottom: 0; display: block; height: 4px; background: rgba(158, 170, 230, 0.3); }
+.progress::before { content: ""; display: block; height: 100%; width: var(--to); background: linear-gradient(90deg, #9eaae6, #161f4a); border-radius: 0 4px 4px 0; }
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes fill { from { width: var(--from); } }
+  .progress::before { animation: fill 0.8s ease-out backwards; }
+}
+nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: #9eaae6; }
+
+/* previous / next bar */
+.pager { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 36px max(20px, calc(50% - 560px)); }
+.pager > span { grid-column: 2; font-size: 16px; color: #17365d; }
+.pager a { background: #161f4a; color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 30px; box-shadow: 0 4px 4px #0004; transition: background-color 0.2s, color 0.2s; }
+.pager a:hover { background: #9eaae6; color: #111; }
+.pager .prev { grid-column: 1; justify-self: start; background: #fff; color: #161f4a; border: 1px solid #161f4a; }
+.pager .next { grid-column: 3; justify-self: end; }
+@media (max-width: 700px) {
+  .pager { grid-template-columns: 1fr 1fr; padding: 28px 16px; }
+  .pager > span { grid-column: 1 / -1; order: -1; text-align: center; }
+  .pager .prev { grid-column: 1; }
+  .pager .next { grid-column: 2; }
+}
